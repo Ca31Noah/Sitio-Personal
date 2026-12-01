@@ -45,20 +45,20 @@ export const services = [
   },
   {
     id: "networks-fiber",
-    title: "Infraestructura de Redes & Fibra Óptica",
-    badge: "Conectividad Empresarial",
-    shortDesc: "Diseño, diagnóstico, soporte y mantenimiento preventivo/correctivo para redes de fibra óptica, Internet y conectividad LAN/Wi-Fi.",
-    description: "Servicios especializados respaldados por experiencia técnica directa en empresas de telecomunicaciones (Cocateve S.A). Solución de caídas de enlace, optimización del ancho de banda y estructuración de redes confiables.",
+    title: "Infraestructura de Redes & Telecomunicaciones",
+    badge: "Operación y Conectividad",
+    shortDesc: "Configuración y operación de OLT/GPON, gestión en MikroTik y monitoreo de tráfico con foco en seguridad de la información.",
+    description: "Configuración y administración de OLT/GPON, gestión de equipos MikroTik, monitoreo de tráfico por usuario y controles orientados a la seguridad de la información, con soporte para continuidad operativa.",
     icon: "Network",
     accentColor: "indigo",
     deliverables: [
-      "Mantenimiento preventivo y correctivo de enlaces de fibra óptica e Internet",
-      "Configuración y diagnóstico de routers, switches y access points",
-      "Resolución ágil de incidencias de conectividad y latencia",
-      "Diseño de topologías de red para oficinas, comercios e instituciones",
-      "Supervisión y control de estabilidad de red para continuidad de operaciones"
+      "Configuración y operación de OLT/GPON y soporte a migraciones de usuarios",
+      "Gestión y administración en MikroTik (políticas, reglas y segmentación básica)",
+      "Monitoreo de tráfico por usuario y análisis de comportamiento en red",
+      "Buenas prácticas de seguridad de la información y control de accesos",
+      "Diagnóstico de conectividad, latencia y estabilidad para operación continua"
     ],
-    technologies: ["Fibra Óptica", "Redes LAN/WLAN", "Cisco Routing & Switching", "TCP/IP", "Diagnóstico de Enlaces"],
+    technologies: ["OLT/GPON", "MikroTik", "Monitoreo de tráfico", "Seguridad de red", "TCP/IP"],
     calculatorKey: "networks"
   },
   {
@@ -214,14 +214,14 @@ export const experience = [
     period: "2024 - 2025",
     location: "Orellana, Ecuador",
     type: "Pasantía Profesional",
-    summary: "Colaboró activamente en el soporte, desarrollo y mantenimiento preventivo de la infraestructura de redes de fibra óptica e Internet, mejorando la estabilidad de la conectividad en la zona.",
+    summary: "Participó en soporte y mantenimiento preventivo de infraestructura de redes, colaborando en la estabilidad de la conectividad en la zona.",
     achievements: [
-      "Mantenimiento preventivo y correctivo sobre redes de fibra óptica e infraestructura de telecomunicaciones.",
-      "Diagnóstico y resolución rápida de problemas de conectividad para clientes residenciales y comerciales.",
-      "Asistencia técnica directa en enlaces troncales, contribuyendo a la estabilidad del servicio de Internet y televisión por cable.",
-      "Documentación de incidencias y mejores prácticas de soporte de campo."
+      "Soporte y mantenimiento preventivo/correctivo sobre infraestructura de redes y telecomunicaciones.",
+      "Configuración de OLT/GPON y apoyo en migraciones de usuarios.",
+      "Trabajo con equipos MikroTik en tareas de gestión y operación de red.",
+      "Diagnóstico y resolución de incidencias de conectividad; documentación de casos y buenas prácticas."
     ],
-    technologies: ["Fibra Óptica", "Redes HFC / FTTH", "Routers & Switches", "Resolución de Conectividad", "Soporte de Campo"]
+    technologies: ["OLT/GPON", "MikroTik", "Redes LAN/WLAN", "TCP/IP", "Soporte de campo"]
   },
   {
     id: "crackmasternet",
@@ -344,10 +344,10 @@ export const skillsGrouped = {
     { name: "HTML5 & CSS3 Semántico", level: "Avanzado", highlight: false }
   ],
   "Redes & Telecomunicaciones": [
-    { name: "Redes de Fibra Óptica (FTTH/HFC)", level: "Avanzado en Campo", highlight: true },
-    { name: "Cisco Routing & Switching", level: "Intermedio / Avanzado", highlight: true },
-    { name: "Topologías LAN & Wi-Fi Empresarial", level: "Avanzado", highlight: true },
-    { name: "Diagnóstico de Enlaces & Latencia", level: "Avanzado", highlight: false },
+    { name: "Configuración y operación de OLT/GPON", level: "Experiencia en campo", highlight: true },
+    { name: "Gestión en MikroTik", level: "Experiencia práctica", highlight: true },
+    { name: "Migraciones de usuarios (GPON/OLT)", level: "Experiencia en campo", highlight: true },
+    { name: "Monitoreo de tráfico por usuario", level: "Experiencia práctica", highlight: false },
     { name: "Protocolos TCP/IP, DNS, DHCP", level: "Avanzado", highlight: false }
   ],
   "Cloud, Datos & Arquitectura": [
@@ -389,11 +389,11 @@ export const calculatorOptions = {
     },
     {
       id: "networks",
-      name: "Redes, Fibra Óptica & Conectividad",
+      name: "Infraestructura de Redes",
       hourlyRate: 25,
       baseHours: 30,
       icon: "Network",
-      description: "Diseño, diagnóstico, estructuración y soporte de redes LAN/Wi-Fi y fibra óptica."
+      description: "Configuración y operación de OLT/GPON, gestión en MikroTik, monitoreo de tráfico y foco en seguridad de la información."
     },
     {
       id: "support",

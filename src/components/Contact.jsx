@@ -10,7 +10,7 @@ export default function Contact() {
 
   const quickPrompts = [
     { label: 'Desarrollo web', msg: 'Hola, me interesa cotizar un desarrollo web moderno y responsivo.' },
-    { label: 'Redes & fibra', msg: 'Hola, requiero asesoría para infraestructura de redes y fibra óptica.' },
+    { label: 'Infraestructura de redes', msg: 'Hola, requiero asesoría para infraestructura de redes (OLT/GPON, MikroTik y monitoreo de tráfico).' },
     { label: 'Soporte TI', msg: 'Hola, busco soporte técnico especializado y optimización de bases de datos.' },
     { label: 'Power BI', msg: 'Hola, me gustaría implementar un dashboard en Power BI para mi negocio.' },
   ];

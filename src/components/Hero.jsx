@@ -12,7 +12,7 @@ const stats = [
 
 const specialties = [
   { icon: Code2, title: 'Desarrollo Web & Software', desc: 'Plataformas modernas, rápidas y escalables', color: 'text-sky-500 bg-sky-50 dark:bg-sky-950/40' },
-  { icon: Network, title: 'Redes & Fibra Óptica', desc: 'Conectividad estable y segura para operar', color: 'text-indigo-500 bg-indigo-50 dark:bg-indigo-950/40' },
+  { icon: Network, title: 'Infraestructura de Redes', desc: 'OLT/GPON, MikroTik y monitoreo de tráfico', color: 'text-indigo-500 bg-indigo-50 dark:bg-indigo-950/40' },
   { icon: Wrench, title: 'Soporte TI & Bases de Datos', desc: 'Mantenimiento, optimización y respaldo', color: 'text-emerald-500 bg-emerald-50 dark:bg-emerald-950/40' },
   { icon: BarChart3, title: 'Cloud & Analítica', desc: 'Escalabilidad, métricas y decisiones con datos', color: 'text-amber-500 bg-amber-50 dark:bg-amber-950/40' },
 ];
@@ -53,7 +53,7 @@ export default function Hero() {
 
             <Reveal delay={0.1}>
               <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                Diseñamos e implementamos soluciones digitales end-to-end: <strong className="text-slate-900 dark:text-white">desarrollo web</strong>, <strong className="text-slate-900 dark:text-white">redes y fibra óptica</strong>, <strong className="text-slate-900 dark:text-white">soporte TI</strong>, cloud y analítica. Cada servicio está orientado a rendimiento, seguridad y continuidad operativa.
+                Diseñamos e implementamos soluciones digitales end-to-end: <strong className="text-slate-900 dark:text-white">desarrollo web</strong>, <strong className="text-slate-900 dark:text-white">infraestructura de redes</strong>, <strong className="text-slate-900 dark:text-white">soporte TI</strong>, cloud y analítica. Cada servicio está orientado a rendimiento, seguridad y continuidad operativa.
               </p>
             </Reveal>
 
