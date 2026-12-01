@@ -12,7 +12,7 @@ const stats = [
 
 const specialties = [
   { icon: Code2, title: 'Desarrollo Web & Software', desc: 'Plataformas modernas, rápidas y escalables', color: 'text-sky-500 bg-sky-50 dark:bg-sky-950/40' },
-  { icon: Network, title: 'Infraestructura de Redes', desc: 'OLT/GPON, MikroTik y monitoreo de tráfico', color: 'text-indigo-500 bg-indigo-50 dark:bg-indigo-950/40' },
+  { icon: Network, title: 'Infraestructura de Redes', desc: 'Conectividad estable y segura para operar', color: 'text-indigo-500 bg-indigo-50 dark:bg-indigo-950/40' },
   { icon: Wrench, title: 'Soporte TI & Bases de Datos', desc: 'Mantenimiento, optimización y respaldo', color: 'text-emerald-500 bg-emerald-50 dark:bg-emerald-950/40' },
   { icon: BarChart3, title: 'Cloud & Analítica', desc: 'Escalabilidad, métricas y decisiones con datos', color: 'text-amber-500 bg-amber-50 dark:bg-amber-950/40' },
 ];
