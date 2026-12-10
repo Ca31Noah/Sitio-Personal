@@ -32,7 +32,7 @@ export const services = [
     shortDesc: "Aplicaciones web modernas, responsivas y de alto rendimiento desarrolladas con React, JavaScript y arquitecturas backend robustas.",
     description: "Diseño y desarrollo de sitios y plataformas web interactivas orientadas a la conversión y experiencia de usuario. Implementación con React, Vite, Tailwind CSS, integración de APIs REST en Python/PHP/Node.js y bases de datos seguras.",
     icon: "Code2",
-    accentColor: "sky", // sky, indigo, emerald, amber, purple, rose
+    accentColor: "electric", // electric, emerald, amber
     deliverables: [
       "Single Page Applications (SPAs) interactivas con React",
       "Sitios corporativos y portales de servicios optimizados para SEO y móviles",
@@ -50,7 +50,7 @@ export const services = [
     shortDesc: "Configuración y operación de OLT/GPON, gestión en MikroTik y monitoreo de tráfico con foco en seguridad de la información.",
     description: "Configuración y administración de OLT/GPON, gestión de equipos MikroTik, monitoreo de tráfico por usuario y controles orientados a la seguridad de la información, con soporte para continuidad operativa.",
     icon: "Network",
-    accentColor: "indigo",
+    accentColor: "electric",
     deliverables: [
       "Configuración y operación de OLT/GPON y soporte a migraciones de usuarios",
       "Gestión y administración en MikroTik (políticas, reglas y segmentación básica)",
@@ -86,7 +86,7 @@ export const services = [
     shortDesc: "Arquitecturas distribuidas, despliegue de microservicios contenerizados y servicios en la nube de alta disponibilidad.",
     description: "Modernización de sistemas tradicionales hacia entornos cloud escalables. Implementación de microservicios independientes, desacoplados y fáciles de mantener para negocios en crecimiento.",
     icon: "Cloud",
-    accentColor: "sky",
+    accentColor: "electric",
     deliverables: [
       "Contenedorización de aplicaciones y servicios con Docker",
       "Arquitectura de microservicios con APIs bien documentadas",
@@ -122,7 +122,7 @@ export const services = [
     shortDesc: "Análisis del comportamiento de amenazas, simulación de riesgos (botnets) y auditoría preventiva de seguridad informática.",
     description: "Evaluación de riesgos y robustecimiento de sistemas informáticos para salvaguardar la integridad y confidencialidad de la información frente a ciberataques comunes.",
     icon: "ShieldCheck",
-    accentColor: "purple",
+    accentColor: "electric",
     deliverables: [
       "Evaluación básica de vulnerabilidades en infraestructura y aplicaciones web",
       "Simulación y estudio de tráfico anómalo y comportamiento de bots",

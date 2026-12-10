@@ -47,11 +47,11 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
                 href={link.href}
                 className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-all ${
                   link.highlight
-                    ? 'text-sky-600 dark:text-sky-400 bg-sky-50 dark:bg-sky-950/40 border border-sky-200/70 dark:border-sky-800/50 hover:bg-sky-100 dark:hover:bg-sky-900/40 flex items-center gap-1 font-semibold'
-                    : 'text-slate-600 dark:text-slate-300 hover:text-sky-600 dark:hover:text-sky-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/50'
+                    ? 'text-electric-600 dark:text-electric-400 bg-electric-50 dark:bg-electric-950/40 border border-electric-200/70 dark:border-electric-800/50 hover:bg-electric-100 dark:hover:bg-electric-900/40 flex items-center gap-1 font-semibold'
+                    : 'text-slate-600 dark:text-slate-300 hover:text-electric-600 dark:hover:text-electric-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/50'
                 }`}
               >
-                {link.highlight && <Sparkles className="w-3.5 h-3.5 text-sky-500 animate-spin-slow" />}
+                {link.highlight && <Sparkles className="w-3.5 h-3.5 text-electric-500 animate-spin-slow" />}
                 {link.name}
               </a>
             ))}
@@ -63,7 +63,7 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
             <button
               onClick={() => setIsDarkMode(!isDarkMode)}
               aria-label="Cambiar tema de color"
-              className="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 text-slate-600 dark:text-slate-300 hover:text-sky-600 dark:hover:text-sky-400 shadow-sm transition-all hover:scale-105"
+              className="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 text-slate-600 dark:text-slate-300 hover:text-electric-600 dark:hover:text-electric-400 shadow-sm transition-all hover:scale-105"
               title={isDarkMode ? "Cambiar a Colores Suaves (Modo Claro)" : "Cambiar a Modo Oscuro"}
             >
               {isDarkMode ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4 text-slate-700" />}
@@ -120,12 +120,12 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
                     onClick={() => setIsOpen(false)}
                     className={`px-3 py-2.5 rounded-xl text-base font-medium flex items-center justify-between transition ${
                       link.highlight
-                        ? 'text-sky-600 dark:text-sky-400 bg-sky-50 dark:bg-sky-950/50 font-semibold'
+                        ? 'text-electric-600 dark:text-electric-400 bg-electric-50 dark:bg-electric-950/50 font-semibold'
                         : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/60'
                     }`}
                   >
                     <span>{link.name}</span>
-                    {link.highlight && <span className="text-xs px-2 py-0.5 rounded-full bg-sky-100 dark:bg-sky-900 text-sky-700 dark:text-sky-300">Interactivo</span>}
+                    {link.highlight && <span className="text-xs px-2 py-0.5 rounded-full bg-electric-100 dark:bg-electric-900 text-electric-700 dark:text-electric-300">Interactivo</span>}
                   </a>
                 ))}
               </div>

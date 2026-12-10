@@ -11,8 +11,8 @@ const stats = [
 ];
 
 const specialties = [
-  { icon: Code2, title: 'Desarrollo Web & Software', desc: 'Plataformas modernas, rápidas y escalables', color: 'text-sky-500 bg-sky-50 dark:bg-sky-950/40' },
-  { icon: Network, title: 'Infraestructura de Redes', desc: 'Conectividad estable y segura para operar', color: 'text-indigo-500 bg-indigo-50 dark:bg-indigo-950/40' },
+  { icon: Code2, title: 'Desarrollo Web & Software', desc: 'Plataformas modernas, rápidas y escalables', color: 'text-electric-500 bg-electric-50 dark:bg-electric-950/40' },
+  { icon: Network, title: 'Infraestructura de Redes', desc: 'Conectividad estable y segura para operar', color: 'text-electric-500 bg-electric-50 dark:bg-electric-950/40' },
   { icon: Wrench, title: 'Soporte TI & Bases de Datos', desc: 'Mantenimiento, optimización y respaldo', color: 'text-emerald-500 bg-emerald-50 dark:bg-emerald-950/40' },
   { icon: BarChart3, title: 'Cloud & Analítica', desc: 'Escalabilidad, métricas y decisiones con datos', color: 'text-amber-500 bg-amber-50 dark:bg-amber-950/40' },
 ];
@@ -22,7 +22,7 @@ export default function Hero() {
   return (
     <section id="inicio" className="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden">
       <motion.div
-        className="absolute top-12 left-1/2 -translate-x-1/2 w-[650px] h-[380px] bg-gradient-to-tr from-sky-400/20 via-indigo-400/15 to-purple-400/10 rounded-full soft-blur-glow -z-10 pointer-events-none"
+        className="absolute top-12 left-1/2 -translate-x-1/2 w-[650px] h-[380px] bg-gradient-to-tr from-electric-400/20 via-electric-500/15 to-electric-700/10 rounded-full soft-blur-glow -z-10 pointer-events-none"
         animate={reduce ? {} : { scale: [1, 1.08, 1], x: ['-50%', '-48%', '-50%'] }}
         transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
       />
@@ -36,7 +36,7 @@ export default function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 text-center lg:text-left space-y-6">
             <Reveal>
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-sky-200 dark:border-sky-800/60 bg-sky-50/80 dark:bg-sky-950/40 text-sky-800 dark:text-sky-300 text-xs font-semibold shadow-xs">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-electric-200 dark:border-electric-800/60 bg-electric-50/80 dark:bg-electric-950/40 text-electric-800 dark:text-electric-300 text-xs font-semibold shadow-xs">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                 <span>Soluciones Tecnológicas Profesionales</span>
               </div>
@@ -45,7 +45,7 @@ export default function Hero() {
             <Reveal delay={0.05}>
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.12]">
                 Tecnología que impulsa{' '}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-600 via-indigo-600 to-teal-600 dark:from-sky-400 dark:via-indigo-400 dark:to-teal-300">
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-electric-700 via-electric-500 to-electric-400 dark:from-electric-300 dark:via-electric-400 dark:to-electric-500">
                   tu negocio
                 </span>
               </h1>
@@ -63,7 +63,7 @@ export default function Hero() {
                   href="#cotizador"
                   whileHover={{ y: -2, scale: 1.01 }}
                   whileTap={{ scale: 0.98 }}
-                  className="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-6 py-3.5 rounded-xl font-semibold bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-600 hover:to-indigo-700 text-white shadow-md shadow-sky-500/20 hover:shadow-lg hover:shadow-sky-500/30 transition-all group"
+                  className="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-6 py-3.5 rounded-xl font-semibold bg-gradient-to-r from-electric-500 to-electric-700 hover:from-electric-600 hover:to-electric-800 text-white shadow-md shadow-electric-500/20 hover:shadow-lg hover:shadow-electric-500/30 transition-all group"
                 >
                   <Calculator className="w-4 h-4" />
                   <span>Cotizar proyecto</span>
@@ -92,7 +92,7 @@ export default function Hero() {
                 return (
                   <StaggerItem key={s.label}>
                     <div className="p-3 rounded-2xl glass-card text-center lg:text-left">
-                      <Icon className="w-4 h-4 text-sky-500 mb-1 mx-auto lg:mx-0" />
+                      <Icon className="w-4 h-4 text-electric-500 mb-1 mx-auto lg:mx-0" />
                       <div className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">{s.value}</div>
                       <div className="text-[11px] text-slate-500 dark:text-slate-400 leading-tight">{s.label}</div>
                     </div>
@@ -108,7 +108,7 @@ export default function Hero() {
               whileHover={reduce ? {} : { y: -4 }}
               transition={{ duration: 0.3 }}
             >
-              <div className="absolute -top-3 -right-3 px-3 py-1 rounded-full bg-gradient-to-r from-sky-500 to-indigo-600 text-white text-[11px] font-bold shadow-lg">
+              <div className="absolute -top-3 -right-3 px-3 py-1 rounded-full bg-gradient-to-r from-electric-500 to-electric-700 text-white text-[11px] font-bold shadow-lg">
                 Enfoque en resultados
               </div>
               <p className="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-4">Áreas de especialidad</p>

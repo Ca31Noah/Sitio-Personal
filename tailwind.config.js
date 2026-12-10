@@ -10,8 +10,20 @@ export default {
       colors: {
         darkBg: '#070a12',
         cardBg: '#0f172a',
-        neonBlue: '#38bdf8',
-        neonPurple: '#a855f7',
+        // Paleta de acento única de la interfaz: azul eléctrico.
+        electric: {
+          50: '#eaf1ff',
+          100: '#d4e3ff',
+          200: '#a9c8ff',
+          300: '#7dacff',
+          400: '#4d8dff',
+          500: '#0066ff',
+          600: '#0052cc',
+          700: '#003d99',
+          800: '#002e73',
+          900: '#001f4d',
+          950: '#00122e',
+        },
       },
       animation: {
         'spin-slow': 'spin 6s linear infinite',

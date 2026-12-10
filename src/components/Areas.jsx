@@ -4,12 +4,12 @@ import { Code2, Network, Database, Cloud, BarChart3, ShieldCheck, Sparkles } fro
 import { Reveal, Stagger, StaggerItem } from './motion/Reveal';
 
 const areas = [
-  { icon: Code2, title: 'Ingeniería Web', desc: 'Aplicaciones SPA, sitios corporativos y productos digitales con foco en rendimiento, UX y mantenibilidad.', points: ['React + Vite', 'APIs REST', 'Arquitectura modular'], color: 'from-sky-500/15 to-sky-500/0 text-sky-500' },
-  { icon: Network, title: 'Infraestructura & Redes', desc: 'Configuración y operación de OLT/GPON, gestión en MikroTik y monitoreo de tráfico con foco en seguridad de la información.', points: ['OLT/GPON', 'MikroTik', 'Monitoreo de tráfico'], color: 'from-indigo-500/15 to-indigo-500/0 text-indigo-500' },
+  { icon: Code2, title: 'Ingeniería Web', desc: 'Aplicaciones SPA, sitios corporativos y productos digitales con foco en rendimiento, UX y mantenibilidad.', points: ['React + Vite', 'APIs REST', 'Arquitectura modular'], color: 'from-electric-500/15 to-electric-500/0 text-electric-500' },
+  { icon: Network, title: 'Infraestructura & Redes', desc: 'Configuración y operación de OLT/GPON, gestión en MikroTik y monitoreo de tráfico con foco en seguridad de la información.', points: ['OLT/GPON', 'MikroTik', 'Monitoreo de tráfico'], color: 'from-electric-500/15 to-electric-500/0 text-electric-500' },
   { icon: Database, title: 'Soporte TI & Datos', desc: 'Continuidad operativa con mantenimiento técnico, administración de bases de datos y respaldos.', points: ['SQL / PostgreSQL', 'Backups & contingencia', 'Soporte nivel 1/2'], color: 'from-emerald-500/15 to-emerald-500/0 text-emerald-500' },
-  { icon: Cloud, title: 'Cloud & Microservicios', desc: 'Arquitecturas escalables, contenedores y despliegues en nube orientados a disponibilidad.', points: ['Docker', 'AWS / GCP', 'Servicios desacoplados'], color: 'from-cyan-500/15 to-cyan-500/0 text-cyan-500' },
+  { icon: Cloud, title: 'Cloud & Microservicios', desc: 'Arquitecturas escalables, contenedores y despliegues en nube orientados a disponibilidad.', points: ['Docker', 'AWS / GCP', 'Servicios desacoplados'], color: 'from-electric-500/15 to-electric-500/0 text-electric-500' },
   { icon: BarChart3, title: 'Business Intelligence', desc: 'Dashboards y modelado de datos para convertir información dispersa en decisiones accionables.', points: ['Power BI + DAX', 'KPIs ejecutivos', 'Automatización de reportes'], color: 'from-amber-500/15 to-amber-500/0 text-amber-500' },
-  { icon: ShieldCheck, title: 'Ciberseguridad', desc: 'Evaluación preventiva, hardening y buenas prácticas para proteger activos digitales.', points: ['Auditoría básica', 'Políticas de acceso', 'Desarrollo seguro'], color: 'from-purple-500/15 to-purple-500/0 text-purple-500' },
+  { icon: ShieldCheck, title: 'Ciberseguridad', desc: 'Evaluación preventiva, hardening y buenas prácticas para proteger activos digitales.', points: ['Auditoría básica', 'Políticas de acceso', 'Desarrollo seguro'], color: 'from-electric-500/15 to-electric-500/0 text-electric-500' },
 ];
 
 export default function Areas() {
@@ -17,8 +17,8 @@ export default function Areas() {
     <section id="areas" className="py-20 md:py-28 relative bg-slate-100/50 dark:bg-[#070b14]/50 border-y border-slate-200/80 dark:border-slate-800/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/50 border border-indigo-200/80 dark:border-indigo-800/50 text-indigo-700 dark:text-indigo-300 text-xs font-semibold uppercase tracking-wider mb-3">
-            <Sparkles className="w-3.5 h-3.5 text-indigo-500" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-electric-50 dark:bg-electric-950/50 border border-electric-200/80 dark:border-electric-800/50 text-electric-700 dark:text-electric-300 text-xs font-semibold uppercase tracking-wider mb-3">
+            <Sparkles className="w-3.5 h-3.5 text-electric-500" />
             <span>Áreas de especialidad</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">Capacidades técnicas al servicio de tu operación</h2>

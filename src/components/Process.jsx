@@ -4,8 +4,8 @@ import { Search, PenTool, Rocket, Headphones, Sparkles } from 'lucide-react';
 import { Reveal, Stagger, StaggerItem } from './motion/Reveal';
 
 const steps = [
-  { icon: Search, title: 'Diagnóstico', desc: 'Analizamos la necesidad, el contexto técnico y los objetivos del negocio para definir el alcance correcto.', color: 'text-sky-500 bg-sky-500/10 border-sky-200 dark:border-sky-800' },
-  { icon: PenTool, title: 'Propuesta & Diseño', desc: 'Diseñamos la solución con arquitectura clara, entregables definidos y estimación transparente.', color: 'text-indigo-500 bg-indigo-500/10 border-indigo-200 dark:border-indigo-800' },
+  { icon: Search, title: 'Diagnóstico', desc: 'Analizamos la necesidad, el contexto técnico y los objetivos del negocio para definir el alcance correcto.', color: 'text-electric-500 bg-electric-500/10 border-electric-200 dark:border-electric-800' },
+  { icon: PenTool, title: 'Propuesta & Diseño', desc: 'Diseñamos la solución con arquitectura clara, entregables definidos y estimación transparente.', color: 'text-electric-500 bg-electric-500/10 border-electric-200 dark:border-electric-800' },
   { icon: Rocket, title: 'Implementación', desc: 'Desarrollo e integración con buenas prácticas, pruebas y comunicación durante todo el proceso.', color: 'text-emerald-500 bg-emerald-500/10 border-emerald-200 dark:border-emerald-800' },
   { icon: Headphones, title: 'Soporte & Evolución', desc: 'Acompañamiento post-entrega, optimización continua y soporte para que la solución siga rindiendo.', color: 'text-amber-500 bg-amber-500/10 border-amber-200 dark:border-amber-800' },
 ];

@@ -14,7 +14,7 @@ export default function IntroSplash({ onDone }) {
       exit={{ opacity: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } }}
     >
       <motion.div
-        className="absolute w-[520px] h-[520px] rounded-full bg-gradient-to-tr from-sky-400/20 via-indigo-400/15 to-teal-400/10 blur-3xl"
+        className="absolute w-[520px] h-[520px] rounded-full bg-gradient-to-tr from-electric-400/20 via-electric-500/15 to-electric-700/10 blur-3xl"
         initial={{ scale: 0.7, opacity: 0 }}
         animate={{ scale: [0.7, 1.1, 1], opacity: [0, 1, 0.7] }}
         transition={{ duration: 1.8, ease: 'easeOut' }}
@@ -35,7 +35,7 @@ export default function IntroSplash({ onDone }) {
           transition={{ duration: 0.7, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
         >
           <div className="text-4xl sm:text-6xl font-black tracking-tight text-slate-900 dark:text-white">
-            NOAH <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-500 via-indigo-500 to-teal-500">DEV</span>
+            NOAH <span className="text-transparent bg-clip-text bg-gradient-to-r from-electric-700 via-electric-500 to-electric-400">DEV</span>
           </div>
           <div className="mt-2 text-sm sm:text-base font-semibold tracking-[0.28em] uppercase text-slate-500 dark:text-slate-400">
             Soluciones IT
@@ -49,7 +49,7 @@ export default function IntroSplash({ onDone }) {
           transition={{ delay: 0.5 }}
         >
           <motion.div
-            className="h-full bg-gradient-to-r from-sky-500 via-indigo-500 to-teal-500"
+            className="h-full bg-gradient-to-r from-electric-700 via-electric-500 to-electric-400"
             initial={{ x: '-100%' }}
             animate={{ x: '100%' }}
             transition={{ duration: 1.2, delay: 0.55, ease: 'easeInOut' }}

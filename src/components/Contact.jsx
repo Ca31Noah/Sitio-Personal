@@ -47,15 +47,15 @@ export default function Contact() {
                 </div>
                 <ArrowRight className="w-4 h-4 text-emerald-600 dark:text-emerald-400 group-hover:translate-x-1 transition-transform" />
               </motion.a>
-              <motion.a whileHover={{ y: -2 }} href={`mailto:${personalInfo.email}`} className="flex items-center justify-between p-4 rounded-2xl bg-sky-50/60 dark:bg-sky-950/30 border border-sky-200/80 dark:border-sky-800/40 hover:border-sky-400 transition group">
+              <motion.a whileHover={{ y: -2 }} href={`mailto:${personalInfo.email}`} className="flex items-center justify-between p-4 rounded-2xl bg-electric-50/60 dark:bg-electric-950/30 border border-electric-200/80 dark:border-electric-800/40 hover:border-electric-400 transition group">
                 <div className="flex items-center space-x-3.5">
-                  <div className="p-2.5 rounded-xl bg-sky-500 text-white"><Mail className="w-5 h-5" /></div>
+                  <div className="p-2.5 rounded-xl bg-electric-500 text-white"><Mail className="w-5 h-5" /></div>
                   <div>
-                    <div className="text-[11px] font-semibold text-sky-700 dark:text-sky-400">Correo electrónico</div>
+                    <div className="text-[11px] font-semibold text-electric-700 dark:text-electric-400">Correo electrónico</div>
                     <div className="text-sm font-bold text-slate-900 dark:text-white">{personalInfo.email}</div>
                   </div>
                 </div>
-                <ArrowRight className="w-4 h-4 text-sky-600 dark:text-sky-400 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="w-4 h-4 text-electric-600 dark:text-electric-400 group-hover:translate-x-1 transition-transform" />
               </motion.a>
               <div className="flex items-start space-x-3.5 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
                 <div className="p-2.5 rounded-xl bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300"><MapPin className="w-5 h-5" /></div>
@@ -70,8 +70,8 @@ export default function Contact() {
             <div className="p-6 rounded-3xl bg-white dark:bg-slate-900/90 border border-slate-200/90 dark:border-slate-800 shadow-sm flex items-center justify-between">
               <span className="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase">Perfiles</span>
               <div className="flex items-center space-x-2.5">
-                <a href={personalInfo.github} target="_blank" rel="noopener noreferrer" className="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-sky-600 text-xs font-mono font-medium transition"><Github className="w-3.5 h-3.5" /><span>GitHub</span></a>
-                <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 hover:bg-sky-100 text-xs font-mono font-medium transition"><Linkedin className="w-3.5 h-3.5" /><span>LinkedIn</span></a>
+                <a href={personalInfo.github} target="_blank" rel="noopener noreferrer" className="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-electric-600 text-xs font-mono font-medium transition"><Github className="w-3.5 h-3.5" /><span>GitHub</span></a>
+                <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl bg-electric-50 dark:bg-electric-950/60 text-electric-700 dark:text-electric-300 hover:bg-electric-100 text-xs font-mono font-medium transition"><Linkedin className="w-3.5 h-3.5" /><span>LinkedIn</span></a>
               </div>
             </div>
 
@@ -79,7 +79,7 @@ export default function Contact() {
               <span className="text-xs font-bold text-slate-400 uppercase tracking-wider block">Atajos rápidos</span>
               <div className="flex flex-wrap gap-2">
                 {quickPrompts.map((p, idx) => (
-                  <motion.button key={idx} type="button" whileHover={{ y: -1 }} whileTap={{ scale: 0.98 }} onClick={() => setFormData({ ...formData, message: p.msg })} className="text-xs px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-sky-50 hover:text-sky-700 dark:hover:bg-sky-950/50 dark:hover:text-sky-300 transition">+ {p.label}</motion.button>
+                  <motion.button key={idx} type="button" whileHover={{ y: -1 }} whileTap={{ scale: 0.98 }} onClick={() => setFormData({ ...formData, message: p.msg })} className="text-xs px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-electric-50 hover:text-electric-700 dark:hover:bg-electric-950/50 dark:hover:text-electric-300 transition">+ {p.label}</motion.button>
                 ))}
               </div>
             </div>
@@ -106,25 +106,25 @@ export default function Contact() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Nombre / Empresa *</label>
-                      <input type="text" required value={formData.name} onChange={(e) => setFormData({ ...formData, name: e.target.value })} placeholder="Tu nombre" className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500/30 focus:border-sky-500 transition" />
+                      <input type="text" required value={formData.name} onChange={(e) => setFormData({ ...formData, name: e.target.value })} placeholder="Tu nombre" className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition" />
                     </div>
                     <div>
                       <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Correo *</label>
-                      <input type="email" required value={formData.email} onChange={(e) => setFormData({ ...formData, email: e.target.value })} placeholder="correo@empresa.com" className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500/30 focus:border-sky-500 transition" />
+                      <input type="email" required value={formData.email} onChange={(e) => setFormData({ ...formData, email: e.target.value })} placeholder="correo@empresa.com" className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition" />
                     </div>
                   </div>
                   <div>
                     <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Servicio de interés</label>
-                    <select value={formData.service} onChange={(e) => setFormData({ ...formData, service: e.target.value })} className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-sky-500/30 focus:border-sky-500 transition cursor-pointer">
+                    <select value={formData.service} onChange={(e) => setFormData({ ...formData, service: e.target.value })} className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition cursor-pointer">
                       {services.map((srv) => <option key={srv.id} value={srv.title}>{srv.title}</option>)}
                     </select>
                   </div>
                   <div>
                     <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Requerimiento *</label>
-                    <textarea required rows={4} value={formData.message} onChange={(e) => setFormData({ ...formData, message: e.target.value })} placeholder="Describe la solución que necesitas, tiempos o dudas técnicas..." className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500/30 focus:border-sky-500 transition resize-none" />
+                    <textarea required rows={4} value={formData.message} onChange={(e) => setFormData({ ...formData, message: e.target.value })} placeholder="Describe la solución que necesitas, tiempos o dudas técnicas..." className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition resize-none" />
                   </div>
                   <div className="pt-2 flex flex-col sm:flex-row gap-3">
-                    <motion.button type="submit" whileHover={{ y: -2 }} whileTap={{ scale: 0.98 }} className="flex-1 inline-flex items-center justify-center space-x-2 py-3.5 px-6 rounded-xl font-bold text-sm bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-600 hover:to-indigo-700 text-white shadow-md shadow-sky-500/20 transition-all"><Send className="w-4 h-4" /><span>Preparar mensaje</span></motion.button>
+                    <motion.button type="submit" whileHover={{ y: -2 }} whileTap={{ scale: 0.98 }} className="flex-1 inline-flex items-center justify-center space-x-2 py-3.5 px-6 rounded-xl font-bold text-sm bg-gradient-to-r from-electric-500 to-electric-700 hover:from-electric-600 hover:to-electric-800 text-white shadow-md shadow-electric-500/20 transition-all"><Send className="w-4 h-4" /><span>Preparar mensaje</span></motion.button>
                     <motion.button type="button" whileHover={{ y: -2 }} whileTap={{ scale: 0.98 }} onClick={dispatchToWhatsApp} className="inline-flex items-center justify-center space-x-2 py-3.5 px-6 rounded-xl font-bold text-sm bg-emerald-500 hover:bg-emerald-600 text-white shadow-md shadow-emerald-500/20 transition-all"><MessageCircle className="w-4 h-4" /><span>WhatsApp directo</span></motion.button>
                   </div>
                 </form>

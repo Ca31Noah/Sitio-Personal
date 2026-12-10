@@ -24,8 +24,8 @@ export default function Projects() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <Reveal className="text-center max-w-3xl mx-auto mb-14">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/50 border border-indigo-200/80 dark:border-indigo-800/50 text-indigo-700 dark:text-indigo-300 text-xs font-semibold uppercase tracking-wider mb-3">
-            <Sparkles className="w-3.5 h-3.5 text-indigo-500" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-electric-50 dark:bg-electric-950/50 border border-electric-200/80 dark:border-electric-800/50 text-electric-700 dark:text-electric-300 text-xs font-semibold uppercase tracking-wider mb-3">
+            <Sparkles className="w-3.5 h-3.5 text-electric-500" />
             <span>Casos y soluciones implementadas</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">Soluciones con impacto real</h2>
@@ -42,7 +42,7 @@ export default function Projects() {
               onClick={() => setActiveFilter(tab.id)}
               className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
                 activeFilter === tab.id
-                  ? 'bg-gradient-to-r from-sky-500 to-indigo-600 text-white shadow-md shadow-sky-500/20'
+                  ? 'bg-gradient-to-r from-electric-500 to-electric-700 text-white shadow-md shadow-electric-500/20'
                   : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-slate-300 dark:hover:border-slate-700'
               }`}
             >
@@ -62,17 +62,17 @@ export default function Projects() {
               exit={{ opacity: 0, scale: 0.97 }}
               transition={{ duration: 0.35 }}
               whileHover={{ y: -6 }}
-              className="p-7 sm:p-8 rounded-3xl bg-white dark:bg-slate-900/80 border border-slate-200/90 dark:border-slate-800 transition-colors duration-300 hover:border-sky-400 dark:hover:border-sky-500 hover:shadow-xl group flex flex-col justify-between"
+              className="p-7 sm:p-8 rounded-3xl bg-white dark:bg-slate-900/80 border border-slate-200/90 dark:border-slate-800 transition-colors duration-300 hover:border-electric-400 dark:hover:border-electric-500 hover:shadow-xl group flex flex-col justify-between"
             >
               <div>
                 {/* Cabecera del proyecto */}
                 <div className="flex items-center justify-between mb-5">
                   <div className="flex items-center space-x-3">
-                    <div className="p-3 rounded-2xl bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 border border-sky-100 dark:border-sky-900/40 group-hover:scale-105 transition-transform">
+                    <div className="p-3 rounded-2xl bg-electric-50 dark:bg-electric-950/60 text-electric-600 dark:text-electric-400 border border-electric-100 dark:border-electric-900/40 group-hover:scale-105 transition-transform">
                       <FolderGit2 className="w-5 h-5" />
                     </div>
                     <div>
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-electric-600 dark:text-electric-400">
                         {project.category}
                       </span>
                       <div className="text-[11px] text-slate-400">
@@ -86,7 +86,7 @@ export default function Projects() {
                       href={project.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-sky-600 transition"
+                      className="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-electric-600 transition"
                       title="Ver en GitHub"
                     >
                       <Github className="w-4 h-4" />
@@ -95,7 +95,7 @@ export default function Projects() {
                 </div>
 
                 {/* Título y descripción */}
-                <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-sky-600 dark:group-hover:text-sky-400 transition-colors">
+                <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-electric-600 dark:group-hover:text-electric-400 transition-colors">
                   {project.title}
                 </h3>
                 
@@ -132,7 +132,7 @@ export default function Projects() {
                 <button
                   type="button"
                   onClick={() => setSelectedProject(project)}
-                  className="w-full py-2.5 px-4 rounded-xl text-xs font-semibold border border-sky-200 dark:border-sky-800/70 bg-sky-50/50 dark:bg-sky-950/30 hover:bg-sky-100 dark:hover:bg-sky-900/40 text-sky-800 dark:text-sky-300 transition-colors flex items-center justify-center space-x-1.5"
+                  className="w-full py-2.5 px-4 rounded-xl text-xs font-semibold border border-electric-200 dark:border-electric-800/70 bg-electric-50/50 dark:bg-electric-950/30 hover:bg-electric-100 dark:hover:bg-electric-900/40 text-electric-800 dark:text-electric-300 transition-colors flex items-center justify-center space-x-1.5"
                 >
                   <span>Ver Ficha Técnica Completa</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -160,7 +160,7 @@ export default function Projects() {
             </button>
 
             <div className="pr-8 mb-6">
-              <span className="text-xs font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400 block mb-1">
+              <span className="text-xs font-bold uppercase tracking-wider text-electric-600 dark:text-electric-400 block mb-1">
                 Ficha Técnica · {selectedProject.category}
               </span>
               <h3 className="text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -221,7 +221,7 @@ export default function Projects() {
                   href={selectedProject.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center space-x-2 text-xs font-semibold text-sky-600 dark:text-sky-400 hover:underline"
+                  className="inline-flex items-center space-x-2 text-xs font-semibold text-electric-600 dark:text-electric-400 hover:underline"
                 >
                   <Github className="w-4 h-4" />
                   <span>Explorar Repositorio en GitHub</span>
