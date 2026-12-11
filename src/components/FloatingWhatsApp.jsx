@@ -16,7 +16,7 @@ export default function FloatingWhatsApp() {
           </motion.div>
         )}
       </AnimatePresence>
-      <motion.a href={getWhatsAppUrl()} target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" whileHover={{ scale: 1.08 }} whileTap={{ scale: 0.95 }} className="w-13 h-13 p-3.5 rounded-full bg-gradient-to-tr from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white shadow-xl shadow-emerald-500/30 flex items-center justify-center">
+      <motion.a href={getWhatsAppUrl()} target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" whileHover={{ scale: 1.08 }} whileTap={{ scale: 0.95 }} className="w-14 h-14 p-3.5 rounded-full bg-gradient-to-tr from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white shadow-xl shadow-emerald-500/30 flex items-center justify-center">
         <MessageCircle className="w-6 h-6" />
       </motion.a>
     </div>

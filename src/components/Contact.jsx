@@ -7,6 +7,7 @@ import { Reveal } from './motion/Reveal';
 export default function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', service: services[0].title, message: '' });
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [copied, setCopied] = useState(false);
 
   const quickPrompts = [
     { label: 'Desarrollo web', msg: 'Hola, me interesa cotizar un desarrollo web moderno y responsivo.' },
@@ -20,7 +21,26 @@ export default function Contact() {
     window.open(getWhatsAppUrl(formattedMsg), '_blank');
   };
 
-  const handleSubmit = (e) => { e.preventDefault(); setIsSubmitted(true); };
+  const buildMessage = () =>
+    `Nombre: ${formData.name}\nCorreo: ${formData.email}\nServicio: ${formData.service}\n\n${formData.message}`;
+
+  // Sin backend: abre el cliente de correo con el mensaje ya precargado.
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    const subject = encodeURIComponent(`Consulta desde la web · ${formData.service}`);
+    const body = encodeURIComponent(buildMessage());
+    window.location.href = `mailto:${personalInfo.email}?subject=${subject}&body=${body}`;
+    setIsSubmitted(true);
+  };
+
+  const copyMessage = async () => {
+    try {
+      await navigator.clipboard.writeText(`Para: ${personalInfo.email}\n\n${buildMessage()}`);
+      setCopied(true);
+    } catch {
+      setCopied(false);
+    }
+  };
 
   return (
     <section id="contacto" className="py-20 md:py-28 relative bg-slate-100/60 dark:bg-[#070b14]/70 border-t border-slate-200/80 dark:border-slate-800/80">
@@ -90,11 +110,12 @@ export default function Contact() {
               {isSubmitted ? (
                 <motion.div initial={{ opacity: 0, scale: 0.98 }} animate={{ opacity: 1, scale: 1 }} className="text-center py-10 space-y-4">
                   <div className="w-16 h-16 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto"><CheckCircle2 className="w-8 h-8" /></div>
-                  <h3 className="text-2xl font-bold text-slate-900 dark:text-white">¡Mensaje listo para enviar!</h3>
-                  <p className="text-sm text-slate-600 dark:text-slate-300 max-w-md mx-auto">Envíalo por WhatsApp para una respuesta inmediata, o vuelve a editarlo si lo necesitas.</p>
+                  <h3 className="text-2xl font-bold text-slate-900 dark:text-white">Tu mensaje está listo</h3>
+                  <p className="text-sm text-slate-600 dark:text-slate-300 max-w-md mx-auto">Abrimos tu cliente de correo con el mensaje precargado. Si no se abrió, copialo y pegalo en tu mail, o mandalo por WhatsApp.</p>
                   <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
                     <motion.button whileHover={{ y: -2 }} whileTap={{ scale: 0.98 }} onClick={dispatchToWhatsApp} className="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-6 py-3 rounded-xl font-bold text-sm bg-gradient-to-r from-emerald-500 to-teal-600 text-white shadow-md shadow-emerald-500/20"><MessageCircle className="w-4 h-4" /><span>Abrir WhatsApp</span></motion.button>
-                    <button onClick={() => setIsSubmitted(false)} className="w-full sm:w-auto px-5 py-3 rounded-xl text-xs font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800">Editar</button>
+                    <button onClick={copyMessage} className="w-full sm:w-auto px-5 py-3 rounded-xl text-xs font-semibold text-electric-700 dark:text-electric-300 bg-electric-50 dark:bg-electric-950/50 hover:bg-electric-100 dark:hover:bg-electric-900/50 transition">{copied ? 'Copiado ✓' : 'Copiar mensaje'}</button>
+                    <button onClick={() => { setIsSubmitted(false); setCopied(false); }} className="w-full sm:w-auto px-5 py-3 rounded-xl text-xs font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800">Editar</button>
                   </div>
                 </motion.div>
               ) : (
@@ -105,26 +126,26 @@ export default function Contact() {
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Nombre / Empresa *</label>
-                      <input type="text" required value={formData.name} onChange={(e) => setFormData({ ...formData, name: e.target.value })} placeholder="Tu nombre" className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition" />
+                      <label htmlFor="contacto-nombre" className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Nombre / Empresa *</label>
+                      <input id="contacto-nombre" name="name" autoComplete="name" type="text" required value={formData.name} onChange={(e) => setFormData({ ...formData, name: e.target.value })} placeholder="Tu nombre" className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition" />
                     </div>
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Correo *</label>
-                      <input type="email" required value={formData.email} onChange={(e) => setFormData({ ...formData, email: e.target.value })} placeholder="correo@empresa.com" className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition" />
+                      <label htmlFor="contacto-correo" className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Correo *</label>
+                      <input id="contacto-correo" name="email" autoComplete="email" type="email" required value={formData.email} onChange={(e) => setFormData({ ...formData, email: e.target.value })} placeholder="correo@empresa.com" className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition" />
                     </div>
                   </div>
                   <div>
-                    <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Servicio de interés</label>
-                    <select value={formData.service} onChange={(e) => setFormData({ ...formData, service: e.target.value })} className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition cursor-pointer">
+                    <label htmlFor="contacto-servicio" className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Servicio de interés</label>
+                    <select id="contacto-servicio" name="service" value={formData.service} onChange={(e) => setFormData({ ...formData, service: e.target.value })} className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition cursor-pointer">
                       {services.map((srv) => <option key={srv.id} value={srv.title}>{srv.title}</option>)}
                     </select>
                   </div>
                   <div>
-                    <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Requerimiento *</label>
-                    <textarea required rows={4} value={formData.message} onChange={(e) => setFormData({ ...formData, message: e.target.value })} placeholder="Describe la solución que necesitas, tiempos o dudas técnicas..." className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition resize-none" />
+                    <label htmlFor="contacto-requerimiento" className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Requerimiento *</label>
+                    <textarea id="contacto-requerimiento" name="message" required rows={4} value={formData.message} onChange={(e) => setFormData({ ...formData, message: e.target.value })} placeholder="Describe la solución que necesitas, tiempos o dudas técnicas..." className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-electric-500/30 focus:border-electric-500 transition resize-none" />
                   </div>
                   <div className="pt-2 flex flex-col sm:flex-row gap-3">
-                    <motion.button type="submit" whileHover={{ y: -2 }} whileTap={{ scale: 0.98 }} className="flex-1 inline-flex items-center justify-center space-x-2 py-3.5 px-6 rounded-xl font-bold text-sm bg-gradient-to-r from-electric-500 to-electric-700 hover:from-electric-600 hover:to-electric-800 text-white shadow-md shadow-electric-500/20 transition-all"><Send className="w-4 h-4" /><span>Preparar mensaje</span></motion.button>
+                    <motion.button type="submit" whileHover={{ y: -2 }} whileTap={{ scale: 0.98 }} className="flex-1 inline-flex items-center justify-center space-x-2 py-3.5 px-6 rounded-xl font-bold text-sm bg-gradient-to-r from-electric-500 to-electric-700 hover:from-electric-600 hover:to-electric-800 text-white shadow-md shadow-electric-500/20 transition-all"><Send className="w-4 h-4" /><span>Enviar por correo</span></motion.button>
                     <motion.button type="button" whileHover={{ y: -2 }} whileTap={{ scale: 0.98 }} onClick={dispatchToWhatsApp} className="inline-flex items-center justify-center space-x-2 py-3.5 px-6 rounded-xl font-bold text-sm bg-emerald-500 hover:bg-emerald-600 text-white shadow-md shadow-emerald-500/20 transition-all"><MessageCircle className="w-4 h-4" /><span>WhatsApp directo</span></motion.button>
                   </div>
                 </form>

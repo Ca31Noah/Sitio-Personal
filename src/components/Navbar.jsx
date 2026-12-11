@@ -14,6 +14,15 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleKey = (event) => {
+      if (event.key === 'Escape') setIsOpen(false);
+    };
+    window.addEventListener('keydown', handleKey);
+    return () => window.removeEventListener('keydown', handleKey);
+  }, [isOpen]);
+
   const navLinks = [
     { name: 'Inicio', href: '#inicio' },
     { name: 'Servicios', href: '#servicios' },
@@ -79,6 +88,17 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
               <MessageCircle className="w-4 h-4" />
               <span>Contactar WhatsApp</span>
             </a>
+
+            {/* Tablet (sm–lg): los links no entran, el desplegable sí */}
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              aria-label={isOpen ? 'Cerrar menú' : 'Abrir menú'}
+              aria-expanded={isOpen}
+              aria-controls="menu-movil"
+              className="lg:hidden p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+            >
+              {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            </button>
           </div>
 
           {/* Mobile buttons */}
@@ -92,8 +112,10 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
             </button>
             <button
               onClick={() => setIsOpen(!isOpen)}
-              aria-label="Abrir menú"
-              className="p-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+              aria-label={isOpen ? 'Cerrar menú' : 'Abrir menú'}
+              aria-expanded={isOpen}
+              aria-controls="menu-movil"
+              className="p-2.5 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
             >
               {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
@@ -105,6 +127,7 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
       <AnimatePresence>
         {isOpen && (
           <motion.div
+            id="menu-movil"
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
